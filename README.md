@@ -1,4 +1,5 @@
 # SmartInfra_AI_Playground
+<img width="1024" height="1024" alt="Generated Image September 22, 2025 - 9_28PM" src="https://github.com/user-attachments/assets/ae970ff1-b46d-4859-a32d-1f6647a2672c" />
 
 ```plaintext
 
